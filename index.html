@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Now - How's the sky looking today?</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <div class="container-custom">
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">
+        <div class="logo-icon">
+          <i class="fas fa-sun" style="color: white;"></i>
+        </div>
+        <span>Weather Now</span>
+      </div>
+      <a href="#" class="settings-btn">
+        <i class="fas fa-cog"></i>
+        <span>32°N ~</span>
+      </a>
+    </div>
+
+    <!-- Main Title -->
+    <h1 class="main-title">How's the sky looking today?</h1>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+      <input type="text" class="search-input" placeholder="Search for a place...">
+      <a href="#" class="search-btn">Search</a>
+    </div>
+
+    <!-- Weather Grid -->
+    <div class="weather-grid">
+      <!-- Main Weather Card -->
+      <div class="main-weather-card">
+
+        <div class="weather-location">Berlin, Germany</div>
+        <div class="weather-date">Tuesday, Aug 8, 2025</div>
+
+        <div class="weather-temp-container">
+          <div class="weather-icon">
+            <i class="fas fa-sun"></i>
+          </div>
+          <div class="weather-temp"><i>20°</i></div>
+        </div>
+      </div>
+
+      <!-- Hourly Forecast -->
+      <div class="hourly-forecast">
+        <div class="forecast-header">
+          <div class="forecast-title">Hourly Forecast</div>
+          <div class="forecast-tabs">
+            <a href="#" class="forecast-tab active">Today</a>
+            <a href="#" class="forecast-tab">Tomorrow</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="hourly-item">
+            <div class="hourly-icon">
+              <i class="fas fa-sun"></i>
+            </div>
+            <div>3 PM</div>
+            <div class="hourly-temp">20°</div>
+          </div>
+          <div class="hourly-item">
+            <div class="hourly-icon">
+              <i class="fas fa-sun"></i>
+            </div>
+            <div>4 PM</div>
+            <div class="hourly-temp">21°</div>
+          </div>
+          <div class="hourly-item">
+            <div class="hourly-icon">
+              <i class="fas fa-cloud-sun"></i>
+            </div>
+            <div>5 PM</div>
+            <div class="hourly-temp">20°</div>
+          </div>
+          <div class="hourly-item">
+            <div class="hourly-icon">
+              <i class="fas fa-cloud-sun"></i>
+            </div>
+            <div>6 PM</div>
+            <div class="hourly-temp">19°</div>
+          </div>
+          <div class="hourly-item">
+            <div class="hourly-icon">
+              <i class="fas fa-cloud"></i>
+            </div>
+            <div>7 PM</div>
+            <div class="hourly-temp">18°</div>
+          </div>
+          <div class="hourly-item">
+            <div class="hourly-icon">
+              <i class="fas fa-cloud"></i>
+            </div>
+            <div>8 PM</div>
+            <div class="hourly-temp">17°</div>
+          </div>
+          <div class="hourly-item">
+            <div class="hourly-icon">
+              <i class="fas fa-moon"></i>
+            </div>
+            <div>9 PM</div>
+            <div class="hourly-temp">16°</div>
+          </div>
+          <div class="hourly-item">
+            <div class="hourly-icon">
+              <i class="fas fa-moon"></i>
+            </div>
+            <div>10 PM</div>
+            <div class="hourly-temp">15°</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Grid -->
+      <div class="stats-grid" style="margin-bottom: 30px;">
+        <div class="stat-card">
+          <div class="stat-label">Feels like</div>
+          <div class="stat-value">18°</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Humidity</div>
+          <div class="stat-value">46%</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Wind</div>
+          <div class="stat-value">14 km/h</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Precipitation</div>
+          <div class="stat-value">0 mm</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Daily Forecast -->
+    <div class="daily-forecast">
+      <div class="forecast-title" style="margin-bottom: 20px;">Daily forecast</div>
+      <div class="forecast-days">
+        <!-- Tuesday -->
+        <div class="day-card">
+          <div class="day-name">Tue</div>
+          <div class="day-icon">
+            <i class="fas fa-sun"></i>
+          </div>
+          <div class="day-temps">
+            <div class="temp-high">26°</div>
+            <div class="temp-low">15°</div>
+          </div>
+        </div>
+
+        <!-- Wednesday -->
+        <div class="day-card">
+          <div class="day-name">Wed</div>
+          <div class="day-icon">
+            <i class="fas fa-cloud-sun"></i>
+          </div>
+          <div class="day-temps">
+            <div class="temp-high">24°</div>
+            <div class="temp-low">14°</div>
+          </div>
+        </div>
+
+        <!-- Thursday -->
+        <div class="day-card">
+          <div class="day-name">Thu</div>
+          <div class="day-icon">
+            <i class="fas fa-cloud"></i>
+          </div>
+          <div class="day-temps">
+            <div class="temp-high">22°</div>
+            <div class="temp-low">13°</div>
+          </div>
+        </div>
+
+        <!-- Friday -->
+        <div class="day-card">
+          <div class="day-name">Fri</div>
+          <div class="day-icon">
+            <i class="fas fa-cloud-rain"></i>
+          </div>
+          <div class="day-temps">
+            <div class="temp-high">19°</div>
+            <div class="temp-low">12°</div>
+          </div>
+        </div>
+
+        <!-- Saturday -->
+        <div class="day-card">
+          <div class="day-name">Sat</div>
+          <div class="day-icon">
+            <i class="fas fa-cloud"></i>
+          </div>
+          <div class="day-temps">
+            <div class="temp-high">21°</div>
+            <div class="temp-low">11°</div>
+          </div>
+        </div>
+
+        <!-- Sunday -->
+        <div class="day-card">
+          <div class="day-name">Sun</div>
+          <div class="day-icon">
+            <i class="fas fa-sun"></i>
+          </div>
+          <div class="day-temps">
+            <div class="temp-high">25°</div>
+            <div class="temp-low">14°</div>
+          </div>
+        </div>
+
+        <!-- Monday -->
+        <div class="day-card">
+          <div class="day-name">Mon</div>
+          <div class="day-icon">
+            <i class="fas fa-cloud-sun"></i>
+          </div>
+          <div class="day-temps">
+            <div class="temp-high">23°</div>
+            <div class="temp-low">13°</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS Bundle (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
